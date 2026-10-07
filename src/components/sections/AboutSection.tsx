@@ -106,7 +106,7 @@ export const AboutSection: React.FC<AboutSectionProps> = () => {
 
               <CardFooter className="pt-4 border-t border-white/10 flex items-center justify-between font-mono text-xs text-muted-foreground/70">
                 <span>MISSION PROTOCOL</span>
-                <span className="text-theme-accent font-semibold tracking-wider">RESURRECTION 2026</span>
+                <span className="text-theme-accent font-semibold tracking-wider">RESURRECTION 2027</span>
               </CardFooter>
             </Card>
           </Reveal>

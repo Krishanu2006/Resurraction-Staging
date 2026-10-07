@@ -306,7 +306,7 @@ export const FloatingMenu: React.FC = () => {
           className="hidden sm:inline-block font-mono text-[10px] tracking-[0.2em] uppercase font-bold opacity-80"
           style={{ color: 'var(--theme-accent)' }}
         >
-          2026
+          2027
         </span>
       </a>
 
@@ -362,11 +362,10 @@ export const FloatingMenu: React.FC = () => {
                       e.preventDefault();
                       handleNavClick(item.href);
                     }}
-                    className={`group flex items-center justify-between p-3 sm:p-3.5 rounded-xl border transition-all duration-200 ${
-                      isActive
+                    className={`group flex items-center justify-between p-3 sm:p-3.5 rounded-xl border transition-all duration-200 ${isActive
                         ? 'border-[var(--theme-accent)] bg-[var(--theme-accent)]/10 text-[var(--theme-accent)] shadow-[0_0_15px_rgba(249,115,22,0.15)]'
                         : 'border-[var(--theme-border)]/60 hover:border-[var(--theme-accent)]/60 bg-white/[0.02] hover:bg-white/[0.06] text-[var(--theme-text)]'
-                    }`}
+                      }`}
                   >
                     <div className="flex items-center gap-3">
                       <span
@@ -449,8 +448,8 @@ export const FloatingMenu: React.FC = () => {
             boxShadow: open
               ? '0 12px 40px rgba(0, 0, 0, 0.75), 0 0 25px color-mix(in srgb, var(--theme-accent) 50%, transparent)'
               : hovered
-              ? '0 12px 35px rgba(0, 0, 0, 0.7), 0 0 20px color-mix(in srgb, var(--theme-accent) 35%, transparent)'
-              : '0 8px 30px rgba(0, 0, 0, 0.6), 0 0 12px color-mix(in srgb, var(--theme-accent) 20%, transparent)',
+                ? '0 12px 35px rgba(0, 0, 0, 0.7), 0 0 20px color-mix(in srgb, var(--theme-accent) 35%, transparent)'
+                : '0 8px 30px rgba(0, 0, 0, 0.6), 0 0 12px color-mix(in srgb, var(--theme-accent) 20%, transparent)',
           }}
         >
           {/* 3JS Orbiting Astrolabe Orb */}
